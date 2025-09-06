@@ -1,0 +1,15 @@
+{
+  "name": "WD Location",
+  "short_name": "WD Location",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#6e8efb",
+  "theme_color": "#2c3e50",
+  "icons": [
+    {
+      "src": "WDLOCATION.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
